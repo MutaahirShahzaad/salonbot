@@ -1,0 +1,7 @@
+{
+  "name": "Aura Salon AI Voice Receptionist",
+  "description": "A 24/7 AI-driven voice receptionist for salons that manages bookings, answers FAQs, and provides service information using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
